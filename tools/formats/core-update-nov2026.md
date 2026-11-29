@@ -46,3 +46,6 @@ No page edits until ~Nov 24; real evaluation ~Dec 1.
 - CORRECTION Nov 27: butlers-pantry-ideas got bot impressions from Nov 24: 240, 1343, 1433, 510 (partial) — 99.8% DESKTOP, pos ~1-2, 0 clicks, Brazil 1,818 of ~3,500 + dozens of odd countries at pos 1.0. Same pattern as "how to organize toilet" bot. Real impressions: Nov 25 ~2,700, Nov 26 ~2,540. Avg position 8.5/9.7 also artificially lowered. RULE: exclude butlers-pantry-ideas desktop/BR spike from comparisons.
 | Nov 26 (final) | 7 | 3977 (bot 1433 -> real ~2,544) | 9.7 | 17 |
 | Nov 27 (Black Friday) | 10 | 4451 (bot 1289 -> real ~3,160) | 9.1 | n/a |
+| Nov 27 (final) | 11 | 5650 (bot 1727 -> real ~3,920) | 9.4 | 12 |
+| Nov 28 | 13 | 6200 (bot 1468 -> real ~4,730) | 8.3 | 21 |
+- Week Nov 22-28: 82 clicks (best week) vs 62 Nov 15-21. xmas calc 4,841 impr / 8 clicks Nov 27-28, pos 3.9.
