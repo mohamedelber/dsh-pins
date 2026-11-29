@@ -178,3 +178,4 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - Nov 27: user approved («نعم»). Added one paragraph before dsh-ai-note linking to 3335 in 1073 kitchen-storage, 651 pantry-organization, 1179 small-laundry-room, 3307 garage-storage. Cache cleared.
 
 ## 2026-11-28 Review sheet sent: 3354 vinyl (publish Nov 30). Math OK (35-45 lb/ft x 13in = 38-49 lb; 3 ft = 105-135). All 7 internal links exist. Intro already direct with numbers.
+- Nov 29: 3354 review done (user: «قم بما يتناسب»). Image 2 alt -> "soft white poly inner sleeve"; added sentence in Step 2 on telling poly vs paper sleeves. Content length now 24667.
