@@ -179,3 +179,8 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 
 ## 2026-11-28 Review sheet sent: 3354 vinyl (publish Nov 30). Math OK (35-45 lb/ft x 13in = 38-49 lb; 3 ft = 105-135). All 7 internal links exist. Intro already direct with numbers.
 - Nov 29: 3354 review done (user: «قم بما يتناسب»). Image 2 alt -> "soft white poly inner sleeve"; added sentence in Step 2 on telling poly vs paper sleeves. Content length now 24667.
+
+## 2026-11-30 publish day 3354 vinyl (US)
+- Live, featured 3337, content 24667 (after review fixes; routine expected 24547). Re-saved via no-op.
+- CSV-71 (Dec 2 + Dec 9 18:00) inside ALL-new-pins-B -> do not re-upload.
+- Reverse links proposed (await approval): 1084 storage-ideas-for-small-spaces, 1890 shelf-spacing-calculator, 1747 bookshelf-decor-ideas, 735 diy-floating-shelves.
