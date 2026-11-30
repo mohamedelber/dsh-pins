@@ -49,3 +49,4 @@ No page edits until ~Nov 24; real evaluation ~Dec 1.
 | Nov 27 (final) | 11 | 5650 (bot 1727 -> real ~3,920) | 9.4 | 12 |
 | Nov 28 | 13 | 6200 (bot 1468 -> real ~4,730) | 8.3 | 21 |
 - Week Nov 22-28: 82 clicks (best week) vs 62 Nov 15-21. xmas calc 4,841 impr / 8 clicks Nov 27-28, pos 3.9.
+| Nov 29 | 12 | 6013 (bot 1386 -> real ~4,630) | 8.5 | 18 |

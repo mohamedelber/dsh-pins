@@ -184,3 +184,4 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - Live, featured 3337, content 24667 (after review fixes; routine expected 24547). Re-saved via no-op.
 - CSV-71 (Dec 2 + Dec 9 18:00) inside ALL-new-pins-B -> do not re-upload.
 - Reverse links proposed (await approval): 1084 storage-ideas-for-small-spaces, 1890 shelf-spacing-calculator, 1747 bookshelf-decor-ideas, 735 diy-floating-shelves.
+- Nov 30: user approved («حسنا»). Added paragraph before dsh-ai-note linking to 3354 in 1084, 1890, 1747, 735. Cache cleared.
