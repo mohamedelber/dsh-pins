@@ -185,3 +185,7 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - CSV-71 (Dec 2 + Dec 9 18:00) inside ALL-new-pins-B -> do not re-upload.
 - Reverse links proposed (await approval): 1084 storage-ideas-for-small-spaces, 1890 shelf-spacing-calculator, 1747 bookshelf-decor-ideas, 735 diy-floating-shelves.
 - Nov 30: user approved («حسنا»). Added paragraph before dsh-ai-note linking to 3354 in 1084, 1890, 1747, 735. Cache cleared.
+
+## 2026-12-01 Improvement program start (user: «يجب أن نبدأ بتحسين كل شيء»)
+- 2638 wallpaper-calculator (before 4 wks: 1 click, 1,603 impr, pos 11.0; main queries "how much wallpaper do i need" pos 41.6, "how many drops in a roll" pos 42.7, room-size queries pos 4-7): new direct-answer intro paragraph added above old intro (4 drops/roll on 2.4 m, 3 m wall = 2 rolls, 3x4 m room = 7, 12x12 ft = 10 double rolls, +1 spare). Old intro kept as 2nd paragraph ("For your own walls, ..."). Measure ~Dec 15.
+- Weekly batch plan: 3 pages/week, impression-only pages first, click pages small edits only, no re-edit within 2 weeks.
