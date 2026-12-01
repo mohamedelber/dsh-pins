@@ -50,3 +50,11 @@ No page edits until ~Nov 24; real evaluation ~Dec 1.
 | Nov 28 | 13 | 6200 (bot 1468 -> real ~4,730) | 8.3 | 21 |
 - Week Nov 22-28: 82 clicks (best week) vs 62 Nov 15-21. xmas calc 4,841 impr / 8 clicks Nov 27-28, pos 3.9.
 | Nov 29 | 12 | 6013 (bot 1386 -> real ~4,630) | 8.5 | 18 |
+
+## 2026-12-01 FINAL EVALUATION (1 week after completion)
+- Pre (Oct 27-Nov 9, per week): 49 clicks, 100 GA organic sessions, engagement 71%.
+- Post (Nov 24-30): 75 clicks (+53%), 141 GA organic sessions (+40%), engagement 52% (calculator visitors). Real impressions ~3,800/day vs ~1,500.
+- Winners (weekly clicks pre->post): xmas calc 1.5->23 (pos 8.7->4.3, season), diy-closet-shelves 0.5->3, under-stairs-shoe 1->3, european-laundry 1.5->3, washer-dryer calc 0.5->2, backpack 0->2, hat 2.5->5 (pos 6.0->9.7 though).
+- Steady: airing cupboard 13->13 (pos 7.5->8.6), under-stairs-doors 3.5->4 (pos 8.2->11.6).
+- Losers: box room 4.5->1, curtain calc 3->1 (pos 17.3->15.5), color-coded closet 2.5->0?, laundry closet 2->0?, bathroom-organization-ideas pos ~11 -> 44.4 (impr 109/wk).
+- Verdict: site net winner. Next: start group-1 improvements (wallpaper calc, small-laundry-room-ideas), 1-2 pages/week, measure after 2 weeks.
