@@ -195,3 +195,8 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 ## 2026-12-03 STANDING PERMISSION (user): «لك كل الصلاحية افعل ما يخدم مصلحة الموقع لكن إذا اردت اي معلومات قد تساعدك اطلب ذلك مني» — act on site-improvement edits without asking each time; still follow edit rules (click pages small edits, no re-edit <2 weeks, no H1/URL change, freeze during core updates), log everything, ask user for info when needed.
 - 1120 hat-storage (before Nov 3-Dec 2: "hat storage ideas" 487 impr pos 9.4, 1 click; "cap storage ideas" 93 pos 9.4): Rank Math title -> "Hat Storage Ideas: 18 Ways to Store Caps, Beanies and Felt Hats" (was "...for Small Spaces: 18 Ways to Store Caps"); direct-answer sentence added at start of intro. Measure ~Dec 17.
 - 2186 under-stairs-doors (before: "angled doors for under stairs" 163 impr pos 15.5): H2 where-to-buy -> "Where to Buy Angled Doors for Under Stairs (and What They Cost)" (anchor kept); FAQ added "Where can I buy angled doors for under stairs?" (Wittswood ~£235, Doors Galore flush ~£425, Doors Sincerely by size; no returns on made-to-measure). Measure ~Dec 17.
+
+## 2026-12-03 publish day 3356 alcove-shelving (UK)
+- Live, featured 3342, 23035 bytes, re-saved via no-op. NOTE: human review sheet was NOT sent before publish (missed) — send post-publish review to user.
+- Reverse links added (standing permission): 3239 built-in-wardrobe, 3088 desk-height-calc, 1878 shelf-decor. Deferred 735 diy-floating-shelves + 1890 shelf-spacing-calc to >= Dec 14 (edited Nov 30).
+- CSV-72 inside ALL-new-pins-B -> do not re-upload.
