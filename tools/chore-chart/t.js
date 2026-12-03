@@ -1,0 +1,15 @@
+const {chromium,devices}=require('playwright');
+(async()=>{const b=await chromium.launch();
+const html='<html><head><meta name=viewport content="width=device-width,initial-scale=1"></head><body style="margin:0;padding:10px;font-family:sans-serif">'+require('fs').readFileSync('tool.html','utf8')+'</body></html>';
+let p=await b.newPage({viewport:{width:390,height:900},deviceScaleFactor:2});const errs=[];p.on('pageerror',e=>errs.push(e.message));
+await p.setContent(html);await p.fill('#dsh-cc-n','Sara');
+await p.locator('#dsh-cc .bx').nth(0).click();await p.locator('#dsh-cc .bx').nth(3).click();
+await p.screenshot({path:'m1.png',fullPage:true});
+await p.click('#dsh-cc-d button:nth-child(3)');await p.locator('#dsh-cc .bx').nth(0).click();await p.locator('#dsh-cc .bx').nth(1).click();
+await p.screenshot({path:'m2.png',fullPage:true});
+await p.reload();await p.setContent(html);
+console.log('after reload state', await p.$eval('#dsh-cc-t',e=>e.textContent));
+const p2=await b.newPage({viewport:{width:1100,height:900}});await p2.setContent(html);await p2.click('#dsh-cc-d button:nth-child(4)');
+await p2.screenshot({path:'d1.png',fullPage:true});
+await p2.emulateMedia({media:'print'});await p2.pdf({path:'print.pdf',landscape:true,format:'Letter'});
+console.log('errors',errs);await b.close();})();

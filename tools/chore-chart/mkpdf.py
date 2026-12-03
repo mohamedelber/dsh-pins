@@ -27,8 +27,8 @@ def star(c, cx, cy, r, stroke, fill=None):
 
 
 def field(c, name, x, y, w, h, size=11):
-    c.acroForm.textfield(name=name, x=x, y=y, width=w, height=h, borderWidth=0, borderColor=CLEAR,
-                         fillColor=CLEAR, textColor=INK, fontName='Helvetica', fontSize=size, forceBorder=False)
+    c.acroForm.textfield(name=name, x=x, y=y - 3, width=w, height=h + 6, borderWidth=0, borderColor=None,
+                         fillColor=None, textColor=INK, fontName='Helvetica', fontSize=size, forceBorder=False, tooltip='Tap to type')
 
 
 def chart(c, d, W, H, tag):
