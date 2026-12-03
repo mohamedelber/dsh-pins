@@ -27,3 +27,11 @@ Conclusion: CPC high and SERPs weak are CONFIRMED; "huge volume" is NOT — dema
 grocery list printable 5,400 | weekly planner printable 5,400 | chore chart printable 3,600 (peaks Jan/Nov) | meal planner printable 1,300 | cleaning schedule printable 880 (Jan–Mar peak 1,600) | moving checklist printable 720 (CPC $1.34) | budget planner printable 480 | pantry labels printable 90 | home management binder printable 70 | declutter checklist printable 70.
 Etsy: cleaning planners selling at $0.31–$1.60 (price war; one listing 9,206 reviews).
 Plan: free printables section on dailyspacehacks (traffic + AdSense + email) → paid Home Organization Binder via Payhip/Gumroad. Verify KD in Semrush first.
+
+## Semrush printables (user screenshots, US desktop, Dec 3 2026)
+- grocery list printable 1.9K KD20 CPC $1.01 | grocery shopping list printable 1.9K KD30 | printable grocery list 1.9K KD30 | free printable grocery shopping list 1.3K KD39 | free printable grocery list 1.0K KD29 | cluster 723 kw / 23.5K. SERP: pinterest, 101planners. Flat all year.
+- chore chart printable 1.3K KD27 CPC $1.14 | childrens chore chart printable 1.6K KD26 | chore list chart printables 1.6K KD31 | printable chore chart 1.6K KD36 | printable children's chore chart 1.3K KD26 | cluster 1.1K kw / 24.2K. SERP: canva, pinterest, imom, daydesigner, thesavvysparrow, adobe, printabulls. Peaks Nov/Jan.
+- cleaning schedule printable 390 KD26 | house cleaning schedule printable 590 KD35 | printable cleaning schedule 590 KD30 | free printable cleaning schedule 320 KD19 | free printable house cleaning schedule 320 KD27 | cluster 206 kw / 6.0K. SERP: canva, aprettylifeinthesuburbs, justagirlandherblog, pinterest (small blogs). Peak Jan–Mar.
+- meal planner printable 480 KD30 | free printable meal planner pdf 720 KD28 | printable weekly meal planner 720 KD25 | printable meal planner 590 KD25 | weekly meal planner printable 480 KD25 | cluster 445 kw / 8.5K. SERP: livecrafteat, canva, printabulls, 101planners, pinterest.
+- weekly planner printable 2.4K KD50 (difficult) | planner printables weekly 2.9K KD41 | cluster 2.0K kw / 31K. SERP canva, daydesigner, adobe. SKIP for now.
+Priority: chore chart + cleaning schedule before late Dec (January peak), then grocery list, then meal planner.
