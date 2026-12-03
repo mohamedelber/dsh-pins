@@ -22,3 +22,8 @@ DataForSEO volumes were grouped/inflated again (e.g. "water heater change cost" 
 | maintenance for tankless hot water heater | 20 | n/a | n/a | DFS said 14,800 — wrong |
 
 Conclusion: CPC high and SERPs weak are CONFIRMED; "huge volume" is NOT — demand is spread over many 100–1,000 keywords; big heads are local "near me" intent.
+
+## Printables / digital store research (Dec 3 2026) — Google Ads US volumes (DataForSEO, exact keywords)
+grocery list printable 5,400 | weekly planner printable 5,400 | chore chart printable 3,600 (peaks Jan/Nov) | meal planner printable 1,300 | cleaning schedule printable 880 (Jan–Mar peak 1,600) | moving checklist printable 720 (CPC $1.34) | budget planner printable 480 | pantry labels printable 90 | home management binder printable 70 | declutter checklist printable 70.
+Etsy: cleaning planners selling at $0.31–$1.60 (price war; one listing 9,206 reviews).
+Plan: free printables section on dailyspacehacks (traffic + AdSense + email) → paid Home Organization Binder via Payhip/Gumroad. Verify KD in Semrush first.
