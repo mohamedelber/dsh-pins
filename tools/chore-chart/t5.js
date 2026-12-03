@@ -1,0 +1,10 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:390,height:800}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
+await p.setContent('<html><body style="font-family:Georgia">'+'<p>other content</p>'.repeat(50)+require('fs').readFileSync('tool.html','utf8')+'</body></html>');
+await p.fill('#dsh-cc-n','Sara');await p.locator('#dsh-cc-d button').nth(3).click();await p.locator('#dsh-cc .tb').nth(2).click();
+await p.evaluate(()=>{window.__printed=0;});
+await p.click('#dsh-cc-print');await p.waitForTimeout(800);
+const fr=p.frames().find(f=>f!==p.mainFrame());
+await fr.evaluate(()=>{});const html=await fr.content();console.log('iframe len',html.length,'has Sara',html.includes('Sara'),'svg',html.includes('<svg'));
+const pg=await b.newPage();await pg.setContent(html);await pg.emulateMedia({media:'print'});await pg.pdf({path:'print4.pdf',format:'Letter',preferCSSPageSize:true});
+console.log(errs);await b.close()})();
