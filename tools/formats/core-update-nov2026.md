@@ -58,3 +58,9 @@ No page edits until ~Nov 24; real evaluation ~Dec 1.
 - Steady: airing cupboard 13->13 (pos 7.5->8.6), under-stairs-doors 3.5->4 (pos 8.2->11.6).
 - Losers: box room 4.5->1, curtain calc 3->1 (pos 17.3->15.5), color-coded closet 2.5->0?, laundry closet 2->0?, bathroom-organization-ideas pos ~11 -> 44.4 (impr 109/wk).
 - Verdict: site net winner. Next: start group-1 improvements (wallpaper calc, small-laundry-room-ideas), 1-2 pages/week, measure after 2 weeks.
+
+## 2026-12-03 AI features report now shows CLICKS (user screenshot, 24h to ~Dec 3 08:00)
+- 8 clicks, 658 impr, CTR 1.2% (vs site web avg ~0.3%).
+- Clicks by page: airing-cupboard 3, xmas-lights-calc 1, washer-dryer-calc 1, hat-storage 1, kitchen-island-calc 1, pantry-shelving 1.
+- Insight: AI citations send real clicks; "ideas" pages with direct answer + detail convert best (airing cupboard).
+- Dec 2026 core update PREANNOUNCED (no date, "not imminent"): focus longer complex queries + personalization. Freeze edits when it starts.
