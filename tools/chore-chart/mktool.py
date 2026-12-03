@@ -9,7 +9,7 @@ js=json.dumps(out,ensure_ascii=False)
 assert "'" not in js and '&' not in js, js
 t=open('tool_src.html').read()
 t=t.replace('<h3>Make your chore chart</h3>','<h3>Customize your chore chart, then print it</h3>')
-t=t.replace('<p class="sub">Pick a chart, type a name, then tap a box each time a chore is done. Your checks stay saved on this device. Print it or save it as a PDF any time.</p>','<p class="sub">Pick a chart, choose a color and a fun theme, type a name and change any chore, then print it or save it as a PDF. No sign-up. You can also tap the boxes to check off chores on screen; your checks stay saved on this device.</p>')
+t=t.replace('<p class="sub">Pick a chart, type a name, then tap a box each time a chore is done. Your checks stay saved on this device. Print it or save it as a PDF any time.</p>','<p class="sub">Pick a chart, choose a color, a fun theme and a frame, type a name and change any chore, then print it or save it as a PDF. No sign-up. You can also tap the boxes to check off chores on screen; your checks stay saved on this device.</p>')
 t=t.replace('__DESIGNS__',js)
 for bad in ['&','</script','<!--']:
     pass
