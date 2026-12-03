@@ -72,7 +72,7 @@ def chart(c, d, W, H, tag):
     for i, r in enumerate(rows):
         if split and i in (0, split):
             c.setFillColor(dark); c.setFont('Mont-B', 9.5)
-            c.drawString(x0 + 4, y - 12, 'EVERY DAY' if i == 0 else 'ONCE A WEEK  ·  tick the day you did it')
+            c.drawString(x0 + 4, y - 12, 'EVERY DAY' if i == 0 else 'ONCE A WEEK  ·  check the day you did it')
             y -= 18
         if i % 2 == 0:
             c.setFillColor(light); c.roundRect(x0, y - rh, W - 2 * M, rh, 6, stroke=0, fill=1)
