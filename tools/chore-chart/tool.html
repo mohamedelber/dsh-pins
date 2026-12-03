@@ -122,6 +122,7 @@ $("dsh-cc-new").onclick=function(){if(!window.confirm("Clear all checks and star
 $("dsh-cc-add").onclick=function(){if(st.chores.length>=14){msg("14 chores is the maximum.");return}st.chores.push("");save();render()};
 $("dsh-cc-rm").onclick=function(){if(st.chores.length<=1)return;var n=st.chores.length-1;st.chores.pop();for(var j=0;j<7;j++){delete st.checks[n+"-"+j]}save();render()};
 $("dsh-cc-def").onclick=function(){var f=fresh();st.chores=f.chores;st.checks={};st.who=[];save();render();msg("Default chores restored.")};
+document.addEventListener("click",function(e){var a=e.target.closest?e.target.closest("[data-cc]"):null;if(!a)return;e.preventDefault();start(a.getAttribute("data-cc"));$("dsh-cc").scrollIntoView({behavior:"smooth",block:"start"})});
 var last=null;try{last=localStorage.getItem("dsh-cc-last")}catch(e){}
 var ok=false;for(var i=0;i<D.length;i++){if(D[i].key==last)ok=true}
 start(ok?last:D[0].key);

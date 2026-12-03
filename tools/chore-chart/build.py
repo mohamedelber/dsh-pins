@@ -24,16 +24,17 @@ CARDS = [
 ]
 BTN = 'display:inline-block;border-radius:999px;padding:8px 14px;font-weight:700;font-size:.88rem;text-decoration:none;margin:4px 6px 0 0'
 def card(f, t, d, k, al):
+    K = k.replace('chore-chart-', '').replace('-v2', '')
     return (f'<div style="background:#FFFDF9;border:1px solid #E3D7C8;border-radius:14px;overflow:hidden;display:flex;flex-direction:column">'
-            f'<img src="{U}{f}" alt="{al}" loading="lazy" width="1400" height="1082" style="width:100%;height:auto;display:block;border-bottom:1px solid #E3D7C8"/>'
+            f'<a href="#dsh-cc" data-cc="{K}" aria-label="Customize this chart"><img src="{U}{f}" alt="{al}" loading="lazy" width="1400" height="1082" style="width:100%;height:auto;display:block;border-bottom:1px solid #E3D7C8"/></a>'
             f'<div style="padding:14px 16px 16px"><p style="margin:0 0 4px;font-weight:700;color:#342E2A">{t}</p>'
             f'<p style="margin:0 0 8px;color:#6E645C;font-size:.92rem;line-height:1.45">{d}</p>'
             f'<a href="{U}{k}-letter.pdf" target="_blank" rel="noopener" style="{BTN};background:#C85A32;color:#fff">US Letter PDF</a>'
-            f'<a href="{U}{k}-a4.pdf" target="_blank" rel="noopener" style="{BTN};background:#EEF3EC;color:#3F5E39;border:1px solid #CFDCC9">A4 PDF</a></div></div>')
+            f'<a href="{U}{k}-a4.pdf" target="_blank" rel="noopener" style="{BTN};background:#EEF3EC;color:#3F5E39;border:1px solid #CFDCC9">A4 PDF</a><a href="#dsh-cc" data-cc="{K}" style="{BTN};background:#fff;color:#342E2A;border:1px solid #E3D7C8">Customize</a></div></div>')
 
 p(f"These free printable chore charts come in six designs: a picture chart for ages 3 to 5, weekly charts for ages 6 to 8 and 9 to 12, a teen chart, a family chart and a blank chart. Each one is a one-page PDF in US Letter and A4, with no sign-up needed. You can also customize any chart right on this page, with your child's name and your own chores, then print it or save it as a PDF from your phone or computer.")
 p(f"Below the downloads you'll find which chores suit each age, based on guidance from the {ext(AAP,'American Academy of Pediatrics')} and the {ext(AACAP,'American Academy of Child and Adolescent Psychiatry')}, the jobs to hold back until kids are older, and how to make a chart actually stick.")
-add('<!-- wp:html -->\n<div class="dsh-pr" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:1.6em 0">' + ''.join(card(*c) for c in CARDS) + '</div>\n'
+add('<!-- wp:html -->\n<p style="margin:1.2em 0 0;font-weight:700;color:#3F5E39">✏️ Tap any chart to customize it with your own name and chores, or download the ready-made PDF.</p><div class="dsh-pr" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:1.6em 0">' + ''.join(card(*c) for c in CARDS) + '</div>\n'
     f'<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:#EEF3EC;border:1px solid #D5E0D0;border-radius:16px;padding:18px 22px;margin:0 0 2em"><div style="flex:1 1 260px"><p style="margin:0 0 4px;font-weight:700;font-size:1.05rem;color:#342E2A">Want them all? Get all 6 chore charts in one PDF</p><p style="margin:0;color:#6E645C;font-size:.92rem">Six landscape pages. Print the ones you need, or laminate them and use a dry-erase marker.</p></div><div><a href="{U}chore-charts-all-6-v2-letter.pdf" target="_blank" rel="noopener" style="{BTN};background:#C85A32;color:#fff">All 6: US Letter</a><a href="{U}chore-charts-all-6-v2-a4.pdf" target="_blank" rel="noopener" style="{BTN};background:#fff;color:#3F5E39;border:1px solid #CFDCC9">All 6: A4</a></div></div>\n<!-- /wp:html -->')
 add('<!-- wp:html -->\n'+open('tool.html').read()+'\n<!-- /wp:html -->')
 h2("How to Use These Chore Charts")
