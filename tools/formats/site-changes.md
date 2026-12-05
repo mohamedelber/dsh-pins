@@ -200,3 +200,8 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - Live, featured 3342, 23035 bytes, re-saved via no-op. NOTE: human review sheet was NOT sent before publish (missed) — send post-publish review to user.
 - Reverse links added (standing permission): 3239 built-in-wardrobe, 3088 desk-height-calc, 1878 shelf-decor. Deferred 735 diy-floating-shelves + 1890 shelf-spacing-calc to >= Dec 14 (edited Nov 30).
 - CSV-72 inside ALL-new-pins-B -> do not re-upload.
+
+## 2026-12-05 Review sheet 3364 declutter-checklist (publish Dec 7)
+- Checked: 7 rooms x items = 44 tick boxes OK; internal links OK.
+- FIXED: Mayo Clinic sunscreen link was wrong (".../consumer-health/expert-answers/sauna/faq-20057957") -> correct ".../adult-health/expert-answers/sunscreen-expire/faq-20057957". Content now 18483 bytes.
+- LESSON: check external source URLs in pre-publish reviews (wrong paths = broken links in audit).
