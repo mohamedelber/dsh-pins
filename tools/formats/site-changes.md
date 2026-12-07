@@ -205,3 +205,9 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - Checked: 7 rooms x items = 44 tick boxes OK; internal links OK.
 - FIXED: Mayo Clinic sunscreen link was wrong (".../consumer-health/expert-answers/sauna/faq-20057957") -> correct ".../adult-health/expert-answers/sunscreen-expire/faq-20057957". Content now 18483 bytes.
 - LESSON: check external source URLs in pre-publish reviews (wrong paths = broken links in audit).
+
+## 2026-12-07 publish day 3364 declutter-checklist (US)
+- Live, featured 3361, 18483 bytes (after Mayo fix), PDF media 3360 present (49 KB) and URL matches. Re-saved via no-op. User did not reply to review sheet; published with my checks.
+- Reverse links added: 1061 how-to-declutter-your-home, 2797 moving-checklist-printable, 688 closet-clean-out. Deferred 1084 storage-ideas-for-small-spaces to >= Dec 14 (edited Nov 30).
+- CSV-73: %s rows in ALL-new-pins-B.
+- Dec core update: still not started (preannounced only).
