@@ -211,3 +211,7 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - Reverse links added: 1061 how-to-declutter-your-home, 2797 moving-checklist-printable, 688 closet-clean-out. Deferred 1084 storage-ideas-for-small-spaces to >= Dec 14 (edited Nov 30).
 - CSV-73: %s rows in ALL-new-pins-B.
 - Dec core update: still not started (preannounced only).
+
+## 2026-12-08 — Review sheet 3358 (christmas tree storage)
+- Verified internal links (771, 1029, 1168, page 2617) and key external sources (UF EDIS, MSU, KTVU, HomeServe) exist. No content changes.
+- 24h preview link sent; reminder set for 3377 hallway-ideas review on Dec 12.
