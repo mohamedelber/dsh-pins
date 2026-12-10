@@ -215,3 +215,8 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 ## 2026-12-08 — Review sheet 3358 (christmas tree storage)
 - Verified internal links (771, 1029, 1168, page 2617) and key external sources (UF EDIS, MSU, KTVU, HomeServe) exist. No content changes.
 - 24h preview link sent; reminder set for 3377 hallway-ideas review on Dec 12.
+
+## 2026-12-10 — Publish day 3358 (artificial christmas tree storage)
+- Published OK, re-saved (19380, featured 3349).
+- Reverse links: 1168 (inline in idea 11), 2617 calculator, 771, 1029 (paragraph before AI note).
+- Dec spam update ran Dec 8-9; no visible impact. Core update not started.
