@@ -226,3 +226,9 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - 3379 feng-shui-bedroom (was scheduled Dec 17) moved to DRAFT. Its pins (CSV-76, Dec 17 + Dec 24 19:00 UTC) are scheduled on Pinterest -> user must remove them himself (we never edit/delete pins).
 - Remaining scheduled posts checked: no Christmas / feng shui content.
 - Existing Christmas pages (calculator 2617, 1168, 3358, table, mantel) left as is pending user decision.
+
+## 2026-12-11 — Christmas pages removal plan (user decision)
+- Phase 1 (0-click pages): 3358, 1168, 1847 table, 1595 mantel -> draft + 301 (1168/3358 -> storage-ideas-for-small-spaces, 1847 -> entryway-table-decor, 1595 -> alcove-shelving-ideas). BLOCKED: Rank Math Redirections module is off; asked user to enable it. Nothing drafted yet.
+- Removed the Dec 10 reverse-link paragraphs to 3358 from 2617, 771, 1029.
+- Still to clean after drafting: internal links in 3307, 2526, 2493, 1614, 1578, 1537, 1518, 1493, 771, 735 (+1614 has a Christmas section in its title).
+- Phase 2: calculator 2617 after the season (~late Dec / early Jan), with 301.
