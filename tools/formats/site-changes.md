@@ -238,3 +238,7 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - Drafted 3358, 1168, 1847, 1595.
 - Link sentences removed from 2659, 2727, 2752, 2493(x2), 3307, 1578, 1537, 1518, 1493, 771, 735(+empty block), 2549, 2526.
 - TODO (rate limit / MCP down): 2617 and 1614 link sentences, check home 105, clear cache, 1614 Christmas section + SEO title.
+
+## 2026-12-11 evening — cleanup finished
+- 2617, 1614 (+orphan "Hosting over the holidays?" para, idea 16 mantel link), 2493 (final holidays para) cleaned. No links left to the 4 drafted pages. Home 105 had none. Cache cleared.
+- OPEN: 1614 coffee-table-decor still has Christmas section (ideas 13-16, H1 "Plus Christmas Looks", FAQ) — H1 rule conflict, ask user. Calculator 2617 phase 2 early Jan.
