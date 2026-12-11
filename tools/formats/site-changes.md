@@ -220,3 +220,9 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - Published OK, re-saved (19380, featured 3349).
 - Reverse links: 1168 (inline in idea 11), 2617 calculator, 771, 1029 (paragraph before AI note).
 - Dec spam update ran Dec 8-9; no visible impact. Core update not started.
+
+## 2026-12-11 — NEW USER RULE: no belief-related content
+- User: «من اليوم فصاعدا تجنب أي محتوى له علاقة بالاعتقادات». No articles/pins/links on religion, religious holidays, feng shui, astrology, luck, spiritual energy etc.
+- 3379 feng-shui-bedroom (was scheduled Dec 17) moved to DRAFT. Its pins (CSV-76, Dec 17 + Dec 24 19:00 UTC) are scheduled on Pinterest -> user must remove them himself (we never edit/delete pins).
+- Remaining scheduled posts checked: no Christmas / feng shui content.
+- Existing Christmas pages (calculator 2617, 1168, 3358, table, mantel) left as is pending user decision.
