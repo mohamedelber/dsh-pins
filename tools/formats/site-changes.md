@@ -242,3 +242,7 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 ## 2026-12-11 evening — cleanup finished
 - 2617, 1614 (+orphan "Hosting over the holidays?" para, idea 16 mantel link), 2493 (final holidays para) cleaned. No links left to the 4 drafted pages. Home 105 had none. Cache cleared.
 - OPEN: 1614 coffee-table-decor still has Christmas section (ideas 13-16, H1 "Plus Christmas Looks", FAQ) — H1 rule conflict, ask user. Calculator 2617 phase 2 early Jan.
+
+## 2026-12-11 night — broken links (from Duet scan, user-shared proposed-fixes.md)
+- Fixed: 3404 huduser->census (+text "the US Census Bureau"); 3412 ausgrid new URL + tradecentre unlinked; 1191 iastate unlinked; 3387 camden unlinked; 3364 FTC pdf -> 2025/06 keep-and-shred alert; 3328 EST budget + dwfire unlinked; 3325 ashfield pdf->page, nhs CHQ->nhsinform; 3377 buildworld + wickes Cheshire unlinked; 1537 energy.gov LED unlinked; 2937 energy.gov insulation unlinked; 2937/2867 mississauga NFPA pdf -> michigan.gov NFPA heating pdf; 3335 energy.gov freezer -> PNNL; 2617 gates unlinked; 3273/2161 LFB under-stairs unlinked; 3143 lrc.rpi x3 unlinked; 3239 littledesigncorner x2 unlinked; 3356 wickes brackets x2 unlinked.
+- PENDING (rate limit): 2617 mantel+table link sentences, Gates sentence; category 1 description link; text/price leftovers (3377 £10 kit, 3356 bracket prices) to review; section 3/4 redirects later (after 2 weeks).
