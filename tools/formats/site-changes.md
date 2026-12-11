@@ -232,3 +232,9 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - Removed the Dec 10 reverse-link paragraphs to 3358 from 2617, 771, 1029.
 - Still to clean after drafting: internal links in 3307, 2526, 2493, 1614, 1578, 1537, 1518, 1493, 771, 735 (+1614 has a Christmas section in its title).
 - Phase 2: calculator 2617 after the season (~late Dec / early Jan), with 301.
+
+## 2026-12-11 (cont.) — Christmas phase 1 done
+- Rank Math Redirections enabled by user. 301s: christmas-decoration-storage + how-to-store-an-artificial-christmas-tree -> storage-ideas-for-small-spaces; christmas-table-decoration-ideas -> entryway-table-decor; christmas-mantel-decorating-ideas -> alcove-shelving-ideas. User confirmed redirect works.
+- Drafted 3358, 1168, 1847, 1595.
+- Link sentences removed from 2659, 2727, 2752, 2493(x2), 3307, 1578, 1537, 1518, 1493, 771, 735(+empty block), 2549, 2526.
+- TODO (rate limit / MCP down): 2617 and 1614 link sentences, check home 105, clear cache, 1614 Christmas section + SEO title.
