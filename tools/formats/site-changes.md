@@ -251,3 +251,8 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 ## 2026-12-12 — Review sheet 3377 hallway-ideas (Dec 14)
 - Removed stale Wickes £10 kit sentence and unsourced Crown Clean Extreme claim; Dulux.ie sentence rewritten without dead link; livingetc picture-hanging-hack -> how-high-to-hang-art; redirect URLs updated (cae, idealhome www x5, furniturebox, labc x2, tiffany, ruglove). Internal slugs verified.
 - Preview link sent. Next review reminder: 3387 small-porch on Dec 19 (feng-shui 3379 is draft).
+
+## 2026-12-12 — Christmas phase 2 (user approved)
+- 301 /christmas-tree-lights-calculator/ -> /rug-size-calculator/; /embed-calculators/christmas-tree-lights/ -> /embed-calculators/.
+- Drafted pages 2617 and 2685. Removed: home 105 Seasonal card, 2683 embed listing section, 1614 closing tree paragraph. No "Christmas" left on 105/2683. Cache cleared.
+- OPEN: 1614 coffee-table-decor Christmas section + H1 (awaiting user).
