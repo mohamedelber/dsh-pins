@@ -256,3 +256,8 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - 301 /christmas-tree-lights-calculator/ -> /rug-size-calculator/; /embed-calculators/christmas-tree-lights/ -> /embed-calculators/.
 - Drafted pages 2617 and 2685. Removed: home 105 Seasonal card, 2683 embed listing section, 1614 closing tree paragraph. No "Christmas" left on 105/2683. Cache cleared.
 - OPEN: 1614 coffee-table-decor Christmas section + H1 (awaiting user).
+
+## 2026-12-12 evening — 1614 coffee-table-decor (user approved H1 change)
+- Title/H1: "Coffee Table Decor: 12 Easy Ideas" (was "16 Easy Ideas, Plus Christmas Looks"). URL unchanged.
+- Removed Christmas section (ideas 13-16 + image 1612), Christmas FAQ, takeaway bullet, quick-pick row; intro now "12 ideas". Excerpt, RM description and focus keyword updated.
+- Site-wide search: only remaining "Christmas" is a passing mention in loft-storage-ideas (cited loft-boarding scheme) — left as is.
