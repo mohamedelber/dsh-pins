@@ -261,3 +261,7 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - Title/H1: "Coffee Table Decor: 12 Easy Ideas" (was "16 Easy Ideas, Plus Christmas Looks"). URL unchanged.
 - Removed Christmas section (ideas 13-16 + image 1612), Christmas FAQ, takeaway bullet, quick-pick row; intro now "12 ideas". Excerpt, RM description and focus keyword updated.
 - Site-wide search: only remaining "Christmas" is a passing mention in loft-storage-ideas (cited loft-boarding scheme) — left as is.
+
+## 2026-12-13 — chore-chart-printable (3557) visibility
+- Indexed (crawl Dec 5) but 0 impressions Dec 3-13; only 1 internal link (toy-storage).
+- Added: home Free Tools card (New) after moving checklist; reverse links from 2837 stuffed-animal and 821 LEGO (before AI note). Cache cleared. Recheck ~Dec 27.
