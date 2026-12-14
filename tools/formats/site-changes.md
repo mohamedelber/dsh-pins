@@ -265,3 +265,6 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 ## 2026-12-13 — chore-chart-printable (3557) visibility
 - Indexed (crawl Dec 5) but 0 impressions Dec 3-13; only 1 internal link (toy-storage).
 - Added: home Free Tools card (New) after moving checklist; reverse links from 2837 stuffed-animal and 821 LEGO (before AI note). Cache cleared. Recheck ~Dec 27.
+
+## 2026-12-14 — Publish day 3377 hallway-ideas
+- Published OK, re-saved (25465). Reverse links: 3178 wainscoting calc, 3160 board-and-batten calc, 3273 hallway-storage. Skipped 2638 wallpaper (measurement window, edited Dec 1). CSV: pins already in ALL-new-pins-B, not asked.
