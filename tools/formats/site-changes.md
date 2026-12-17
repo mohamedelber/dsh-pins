@@ -268,3 +268,9 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 
 ## 2026-12-14 — Publish day 3377 hallway-ideas
 - Published OK, re-saved (25465). Reverse links: 3178 wainscoting calc, 3160 board-and-batten calc, 3273 hallway-storage. Skipped 2638 wallpaper (measurement window, edited Dec 1). CSV: pins already in ALL-new-pins-B, not asked.
+
+## 2026-12-17 — Measurements (14d before vs 14d after edits)
+- 2638 wallpaper (Dec 1 intro): 0 clicks before/after, ~60 impr/day, pos ~10. No effect.
+- 1120 hat-storage (Dec 3 title+intro): 8 clicks/1247 impr/pos 9.3 -> 6/1305/9.1. Flat (noise).
+- 2186 under-stairs-doors (Dec 3 H2+FAQ): 7/1386/11.5 -> 4/1510/10.3. Position +1.2, more impr, fewer clicks. Flat/slightly negative CTR.
+- Lesson: small title/intro edits on these pages did not move clicks; focus effort elsewhere.
