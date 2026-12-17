@@ -274,3 +274,6 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - 1120 hat-storage (Dec 3 title+intro): 8 clicks/1247 impr/pos 9.3 -> 6/1305/9.1. Flat (noise).
 - 2186 under-stairs-doors (Dec 3 H2+FAQ): 7/1386/11.5 -> 4/1510/10.3. Position +1.2, more impr, fewer clicks. Flat/slightly negative CTR.
 - Lesson: small title/intro edits on these pages did not move clicks; focus effort elsewhere.
+
+## 2026-12-17 — 3379 feng-shui publish-day trigger fired: SKIPPED (post is draft by user belief rule). No links, no indexing reminder.
+- NOTE for future publish-day triggers (3387, 3401, 3404, 3412, 3435, 3420, 3442, 3449, 3428, 3456): do NOT ask about CSV uploads (all in ALL-new-pins-B). 3428 bedroom-colour: do NOT link from feng-shui (draft); scan 3428 for belief content (feng shui, colour meaning/energy) before/at publish.
