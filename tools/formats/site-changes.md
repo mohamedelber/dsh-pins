@@ -280,3 +280,4 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 
 ## 2026-12-18 — AdSense
 - User has an active AdSense account (pub ID ca-pub-1537551385467076). Added site dailyspacehacks.com; user pasted snippet in WPCode Header & Footer; ownership validated. Full site cache cleared. Next: user clicks Request review. After approval: ads.txt (google.com, pub-1537551385467076, DIRECT, f08c47fec0942fa0) + GDPR message for UK/EEA.
+- 11:29: EU/UK GDPR consent message PUBLISHED for dailyspacehacks.com (EN, logo, privacy URL, Do not consent ON for all countries, optimisation ON). Watch UK engagement in GA. Check whether user pressed Request review.
