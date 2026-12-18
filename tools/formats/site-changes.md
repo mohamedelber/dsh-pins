@@ -277,3 +277,6 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 
 ## 2026-12-17 — 3379 feng-shui publish-day trigger fired: SKIPPED (post is draft by user belief rule). No links, no indexing reminder.
 - NOTE for future publish-day triggers (3387, 3401, 3404, 3412, 3435, 3420, 3442, 3449, 3428, 3456): do NOT ask about CSV uploads (all in ALL-new-pins-B). 3428 bedroom-colour: do NOT link from feng-shui (draft); scan 3428 for belief content (feng shui, colour meaning/energy) before/at publish.
+
+## 2026-12-18 — AdSense
+- User has an active AdSense account (pub ID ca-pub-1537551385467076). Added site dailyspacehacks.com; user pasted snippet in WPCode Header & Footer; ownership validated. Full site cache cleared. Next: user clicks Request review. After approval: ads.txt (google.com, pub-1537551385467076, DIRECT, f08c47fec0942fa0) + GDPR message for UK/EEA.
