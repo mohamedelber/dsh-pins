@@ -285,3 +285,7 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 ## 2026-12-19 — Review sheet 3387 small-porch (Dec 21)
 - Camden attribution removed; redirect URLs fixed (idealhome x4, legislation, planningportal porches + householder, theiet, niceic). England householder fee updated £548 -> £575 (national increase from 8 Dec 2026, gov.uk PDF). Wales £585 unchanged. EST draught link left (redirects; claim not re-verified).
 - Preview sent. Next review reminder: 3401 on Dec 26.
+
+## 2026-12-21 — Publish day 3387 small-porch
+- Published OK, re-saved (27231). Reverse links: 3377 hallway-ideas, 760 small-entryway, 2403 rug-size calc (doormat). Cache cleared. CSV not asked (in ALL-new-pins-B).
+- Week Dec 14-20: GSC 88 clicks (record), GA organic 223 (+29
