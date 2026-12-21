@@ -288,4 +288,4 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 
 ## 2026-12-21 — Publish day 3387 small-porch
 - Published OK, re-saved (27231). Reverse links: 3377 hallway-ideas, 760 small-entryway, 2403 rug-size calc (doormat). Cache cleared. CSV not asked (in ALL-new-pins-B).
-- Week Dec 14-20: GSC 88 clicks (record), GA organic 223 (+29
+- Week Dec 14-20: GSC 88 clicks (record), GA organic 223 (+29 percent, first >200/wk). Dec 19 21 clicks, Dec 20 20 clicks, GA Dec 20 organic 46 (record).
