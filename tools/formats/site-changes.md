@@ -289,3 +289,8 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 ## 2026-12-21 — Publish day 3387 small-porch
 - Published OK, re-saved (27231). Reverse links: 3377 hallway-ideas, 760 small-entryway, 2403 rug-size calc (doormat). Cache cleared. CSV not asked (in ALL-new-pins-B).
 - Week Dec 14-20: GSC 88 clicks (record), GA organic 223 (+29 percent, first >200/wk). Dec 19 21 clicks, Dec 20 20 clicks, GA Dec 20 organic 46 (record).
+
+## 2026-12-26 — Review sheet 3401 organise-wardrobe (Dec 28)
+- Redirect URLs fixed: fcilondon slash, wrap.ngo www, recyclenow www x2, idealhome www x2. Internal links OK. No prices. No belief content.
+- NOTE: December 2026 core update actually ran Dec 2 - Dec 18 (disclosed Dec 16). Site was a clear winner (weekly GSC clicks 69 -> 73 -> 88 -> 125).
+- Next review reminder: 3404 on Jan 2.
