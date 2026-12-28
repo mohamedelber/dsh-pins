@@ -294,3 +294,9 @@ Skipped: airing-cupboard (top page), curtain-size-calc (hit by update, evaluate 
 - Redirect URLs fixed: fcilondon slash, wrap.ngo www, recyclenow www x2, idealhome www x2. Internal links OK. No prices. No belief content.
 - NOTE: December 2026 core update actually ran Dec 2 - Dec 18 (disclosed Dec 16). Site was a clear winner (weekly GSC clicks 69 -> 73 -> 88 -> 125).
 - Next review reminder: 3404 on Jan 2.
+
+## 2026-12-28 — Publish day 3401 organise-wardrobe
+- Published OK, re-saved (32194). Reverse links: 3239 built-in-wardrobe, 1926 belt-storage. Cache cleared. CSV not asked.
+- AdSense REJECTED Dec 26 (low value content). Plan: real photos, stronger About, highlight calculators, prune weak posts, reapply ~Feb; consider Journey (Grow). Awaiting user answers.
+- Records: Dec 26 36 clicks, Dec 27 38 clicks; GA Dec 27 organic 79; week Dec 20-26 GA organic 318 (+54 percent).
+- under-stairs-storage: query "how to organize staircase" 2179 impr 0 clicks = bot-like; real "under stairs storage ideas" pos 1.6.
